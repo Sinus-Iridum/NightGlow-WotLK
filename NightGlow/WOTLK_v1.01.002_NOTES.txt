@@ -1,0 +1,12 @@
+NightGlow WotLK 3.3.5a v1.01.002 - bugfix and hardening pass
+
+- Check Now is now a true one-time check and works even when automatic NightGlow checks are disabled.
+- Check Now reports game-server time, wanted glow state, mode/reason, and resulting ffxGlow value.
+- Silent login/world/zone checks no longer swallow a scheduled-change announcement before the next normal interval check.
+- SavedVariables are defensively validated and repaired for invalid booleans, times, interval values, and override modes.
+- Equal Glow ON / Glow OFF schedule times are rejected in the GUI and slash commands; corrupted equal saved times repair to safe defaults.
+- GUI and slash interval settings now both require whole-number seconds of at least 5.
+- Explicit Auto / Force / Enabled actions use one concise confirmation instead of duplicate state-change messages.
+- Removed redundant GUI refreshes from actions that already refresh through glow application.
+- Near-duplicate login/world/zone event checks are coalesced within 0.5 seconds while preserving immediate responsiveness.
+- Standard ## Version remains unchanged per the compatibility metadata policy; fork version advances through X-Fork-Version.

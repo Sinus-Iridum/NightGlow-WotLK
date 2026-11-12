@@ -1,0 +1,4 @@
+NightGlow v1.02.001
+
+- Aligned the interval controls and made /nightglow toggle the settings window
+  directly.

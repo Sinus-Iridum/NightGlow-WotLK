@@ -1,0 +1,9 @@
+NightGlow WotLK 3.3.5a v1.01.001 - metadata convention update
+
+- Metadata-only repack; addon code and behavior are unchanged from the accepted v1.01.001 build.
+- Added ## X-Fork-Version: 1.01.001.
+- Public author/maintainer identity updated to Sinus_Iridum.
+- Removed prior internal branding from distributable addon metadata.
+- Kept ## Interface: 30300, SavedVariables, and all runtime metadata unchanged.
+- Kept the standard ## Version: 1.01.001 because no separate upstream/original NightGlow version can be verified from the available project evidence.
+- No X-Original-* metadata or (Forked-from-v...) filename component was invented.

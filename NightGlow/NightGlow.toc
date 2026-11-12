@@ -1,0 +1,14 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/NightGlow-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: NightGlow
+## Notes: Toggles Full-Screen Glow (ffxGlow) by in-game day/night time for WotLK 3.3.5a.
+## Author: Sinus_Iridum
+## Version: 1.01.001
+## X-Fork-Version: 1.02.002
+## X-NightGlowBuild: WotLK 3.3.5a v1.02.002
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## SavedVariables: NightGlowDB
+
+NightGlow.lua

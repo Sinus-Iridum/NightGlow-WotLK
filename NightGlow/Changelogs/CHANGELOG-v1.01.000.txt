@@ -1,0 +1,6 @@
+NightGlow v1.01.000
+
+- Adds a simple no-tabs standalone GUI opened with /nightglow gui.
+- GUI shows readable multiline status information.
+- GUI controls: schedule times, interval, enabled toggle, announce toggle, Auto, Force
+  ON, Force OFF, and Check.

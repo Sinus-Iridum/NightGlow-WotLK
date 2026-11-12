@@ -1,0 +1,6 @@
+NightGlow v1.00.001
+
+- Changed /nightglow status from one long pipe-separated chat line to separate lines.
+- Updated TOC version to 1.00.001.
+- /nightglow check still applies the setting and then prints the same readable status
+  block.

@@ -1,0 +1,11 @@
+NightGlow WotLK 3.3.5a v1.02.000 - fancy standalone GUI redesign
+
+- Rebuilt the standalone GUI from the latest accepted v1.01.002 bugfix/hardening build.
+- No tabs; all NightGlow controls remain in one compact standalone window.
+- Self-contained dark panel theme inspired by GUI conventions observed in Skinner, kgPanels/AceGUI, and ElvUI.
+- Uses NightGlow's bundled BFBackdrop.tga as a tintable solid texture; no dependency on those addons.
+- Added flat 1px borders, section cards, status cards, hover/focus states, compact labels, and consistent spacing.
+- Reorganized the interface into Live Status, Night Schedule, Automation, and Manual Control sections.
+- Preserves all v1.01.002 logic fixes and slash commands.
+- Added Escape-key closing via UISpecialFrames.
+- Standard ## Version remains 1.01.001 per the compatibility-preservation policy; fork release version is X-Fork-Version 1.02.000.

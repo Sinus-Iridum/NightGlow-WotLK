@@ -1,0 +1,8 @@
+NightGlow WotLK 3.3.5a v1.02.001 - GUI alignment and slash-command polish
+
+- Aligned the Interval label, value field, seconds label, and Apply button with the Automation row.
+- /nightglow now opens/closes the standalone GUI directly.
+- Removed /nightglow gui/config/options/window as GUI commands.
+- /nightglow help now prints the command list.
+- Updated the GUI footer to advertise /nightglow instead of /nightglow gui.
+- Preserved all validated v1.02.000 behavior.

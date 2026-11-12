@@ -1,0 +1,8 @@
+NightGlow v1.01.002
+
+- Removed redundant GUI refreshes from actions that already refresh through glow
+  application.
+- Check Now is now a true one-time check and works even when automatic NightGlow
+  checks are disabled.
+- Check Now reports game-server time, wanted glow state, mode/reason, and resulting
+  ffxGlow value.

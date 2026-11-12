@@ -1,0 +1,7 @@
+NightGlow WotLK 3.3.5a v1.01.000 - standalone GUI
+
+- Adds a simple no-tabs standalone GUI opened with /nightglow gui.
+- GUI shows readable multiline status information.
+- GUI controls: schedule times, interval, enabled toggle, announce toggle, Auto, Force ON, Force OFF, and Check.
+- Layout is fixed-width with short labels to avoid overlapping text and screen overflow.
+- Keeps all existing slash commands from v1.00.001.

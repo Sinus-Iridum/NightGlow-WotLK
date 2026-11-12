@@ -1,0 +1,7 @@
+NightGlow v1.02.000
+
+- Rebuilt the standalone GUI from the latest accepted v1.01.002 bugfix/hardening
+  build.
+- Added flat 1px borders, section cards, status cards, hover/focus states, compact
+  labels, and consistent spacing.
+- Added Escape-key closing via UISpecialFrames.

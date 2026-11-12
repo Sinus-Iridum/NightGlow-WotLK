@@ -1,0 +1,5 @@
+NightGlow WotLK 3.3.5a v1.00.001 - readable status output
+
+- Changed /nightglow status from one long pipe-separated chat line to separate lines.
+- /nightglow check still applies the setting and then prints the same readable status block.
+- Updated TOC version to 1.00.001.

@@ -1,0 +1,8 @@
+NightGlow WotLK 3.3.5a v1.01.001 - GUI polish
+
+- Darkened the GUI interior slightly so the world behind it is less visible.
+- Replaced the glitchy InputBoxTemplate edit boxes with ButtonForge-style custom dark edit boxes.
+- Added the ButtonForge Backdrop.tga texture under NightGlow/Textures/BFBackdrop.tga for edit box backgrounds.
+- Renamed the GUI button from "Check" to "Check Now".
+- Check Now now explains that it reads current game/server time and immediately applies the wanted glow state.
+- Updated /nightglow check wording to match the GUI.

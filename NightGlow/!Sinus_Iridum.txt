@@ -1,0 +1,50 @@
+NightGlow for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/NightGlow-WotLK
+
+v1.02.002
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.02.001
+- Aligned the interval controls and made /nightglow toggle the settings window
+  directly.
+
+v1.02.000
+- Rebuilt the standalone GUI from the latest accepted v1.01.002 bugfix/hardening
+  build.
+- Added flat 1px borders, section cards, status cards, hover/focus states, compact
+  labels, and consistent spacing.
+- Added Escape-key closing via UISpecialFrames.
+
+v1.01.002
+- Removed redundant GUI refreshes from actions that already refresh through glow
+  application.
+- Check Now is now a true one-time check and works even when automatic NightGlow
+  checks are disabled.
+- Check Now reports game-server time, wanted glow state, mode/reason, and resulting
+  ffxGlow value.
+
+v1.01.001
+- Replaced the glitchy InputBoxTemplate edit boxes with ButtonForge-style custom dark
+  edit boxes.
+- Added the ButtonForge Backdrop.tga texture under NightGlow/Textures/BFBackdrop.tga
+  for edit box backgrounds.
+- Updated /nightglow check wording to match the GUI.
+
+v1.01.000
+- Adds a simple no-tabs standalone GUI opened with /nightglow gui.
+- GUI shows readable multiline status information.
+- GUI controls: schedule times, interval, enabled toggle, announce toggle, Auto, Force
+  ON, Force OFF, and Check.
+
+v1.00.001
+- Changed /nightglow status from one long pipe-separated chat line to separate lines.
+- Updated TOC version to 1.00.001.
+- /nightglow check still applies the setting and then prints the same readable status
+  block.
+
+v1.00.000
+- Changes from the uploaded version:.
+

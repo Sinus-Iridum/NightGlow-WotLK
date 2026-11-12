@@ -1,0 +1,7 @@
+NightGlow v1.01.001
+
+- Replaced the glitchy InputBoxTemplate edit boxes with ButtonForge-style custom dark
+  edit boxes.
+- Added the ButtonForge Backdrop.tga texture under NightGlow/Textures/BFBackdrop.tga
+  for edit box backgrounds.
+- Updated /nightglow check wording to match the GUI.
